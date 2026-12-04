@@ -1,0 +1,9 @@
+source,url,coverage,status
+ACS PUMS,https://www.census.gov/programs-surveys/acs/microdata/access/2024.html,Individual demographic and occupational microdata,Identified; raw data not acquired
+IPUMS USA,https://usa.ipums.org/usa/,Historical harmonized Census microdata,Identified
+Minnesota DEED,"https://apps.deed.state.mn.us/lmi/oes/DetailedOccupationData.aspx?code=311131&geog=US,MN","Employment, wages and projections",Published summaries identified
+Minnesota State Demographer,https://mn.gov/admin/demography/,Immigration and population aging,Published summaries identified
+CMS Payroll-Based Journal,https://data.cms.gov/,Nursing facility staffing and employment hours,Not extracted
+CMS Care Compare,https://www.medicare.gov/care-compare/,Nursing facility characteristics and quality,Not extracted
+PHI Minnesota Workforce Profile,https://www.phinational.org/state/minnesota/,Direct care workforce demographics,Identified
+Minnesota DHS and federal fraud records,https://mn.gov/dhs/,"Investigations, charges, convictions and oversight",Not systematically compiled
