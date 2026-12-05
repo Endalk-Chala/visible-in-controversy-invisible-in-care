@@ -1,0 +1,2 @@
+verification_id,original_manifest_record,related_lead_id,verifier_type,verification_date,original_url,verification_scope,independent_playback_status,notes
+VER-2026-001,ORIG-006,MN26-004,user,2026-12-04,https://www.youtube.com/watch?v=zX_EAuO-h28,original_video_link_confirmed,not_accessible_to_assistant,User confirms the original campaign advertisement at this URL; content transcript and frames not independently checked
