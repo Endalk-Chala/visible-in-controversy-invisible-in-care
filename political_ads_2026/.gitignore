@@ -1,0 +1,10 @@
+data/raw_private/
+private/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.pdf
+.env
+__pycache__/
+.DS_Store
