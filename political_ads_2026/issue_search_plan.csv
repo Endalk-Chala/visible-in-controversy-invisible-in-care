@@ -1,0 +1,9 @@
+query_id,platform,issue_family,query_terms,period_start,period_end,execution_status
+Q001,Meta,fraud,"fraud|waste|corruption|Feeding Our Future|Medicaid fraud",2026-01-01,2026-11-03,not_executed
+Q002,Meta,immigration,"immigration|refugee|deportation|sanctuary",2026-01-01,2026-11-03,not_executed
+Q003,Meta,public_safety,"crime|public safety|gangs|violence",2026-01-01,2026-11-03,not_executed
+Q004,Google/YouTube,fraud,"fraud|waste|corruption|Medicaid fraud",2026-01-01,2026-11-03,not_executed
+Q005,Google/YouTube,immigration,"immigration|refugee|deportation",2026-01-01,2026-11-03,not_executed
+Q006,Google/YouTube,public_safety,"crime|safety|gangs|violence",2026-01-01,2026-11-03,not_executed
+Q007,Archives,identity_supplement,"Somali|Somalis|Somali Minnesotans",2026-01-01,2026-11-03,not_executed
+Q008,FCC,political_files,"MN station political files and advertiser names",2026-01-01,2026-11-03,not_executed
