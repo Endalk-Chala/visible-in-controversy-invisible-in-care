@@ -1,0 +1,16 @@
+record_id,advertiser,date_start,issue_preliminary,meta_ad_id,archive_url,verification_status
+COL26-001,MN Restore Sanity PAC,2026-09-21,fraud,2248161476132825,https://vipima.com/us/advertisers/mn-restore-sanity-pac,image_preview_inspected
+COL26-002,MN Restore Sanity PAC,2026-09-21,fraud,1058039033503646,https://vipima.com/us/advertisers/mn-restore-sanity-pac,image_preview_inspected
+COL26-003,MN Restore Sanity PAC,2026-10-09,election_integrity,4231082550526217,https://vipima.com/us/advertisers/mn-restore-sanity-pac,out_of_scope_preview
+COL26-004,MN Restore Sanity PAC,2026-10-11,fraud,1526421128441330,https://vipima.com/us/advertisers/mn-restore-sanity-pac,image_preview_inspected
+COL26-005,MN Restore Sanity PAC,2026-07-07,unknown,,https://vipima.com/us/advertisers/mn-restore-sanity-pac,removed_unavailable
+COL26-006,MN Restore Sanity PAC,2026-07-31,fraud,1070452112173200,https://vipima.com/us/advertisers/mn-restore-sanity-pac,image_preview_inspected
+COL26-007,Our America,2026-10-15,fraud,1485652020284679,https://vipima.com/us/advertisers/our-america,archive_text_visible
+COL26-008,North Star Dawn,2026-07-13,fraud,1029078232848133,https://vipima.com/us/advertisers/north-star-dawn,archive_text_visible
+COL26-009,Amy Klobuchar,2026-07-24,fraud,2981106085614374,https://vipima.com/us/advertisers/amy-klobuchar,archive_text_visible
+COL26-010,Kendall Qualls,2026-07-16,fraud,1771027823923969,https://vipima.com/us/advertisers/kendall-qualls,archive_text_visible
+COL26-011,Kendall Qualls,2026-07-16,fraud,,https://vipima.com/us/advertisers/kendall-qualls,archive_text_visible
+COL26-012,Alliance for a Better Minnesota,2026-09-23,fraud,4142549882548692,https://vipima.com/us/advertisers/alliance-for-a-better-minnesota,archive_text_visible
+COL26-013,Alliance for a Better Minnesota,2026-09-23,fraud,,https://vipima.com/us/advertisers/alliance-for-a-better-minnesota,archive_text_visible_possible_duplicate
+COL26-014,Alliance for a Better Minnesota,2026-09-23,fraud,944770551486029,https://vipima.com/us/advertisers/alliance-for-a-better-minnesota,archive_text_visible
+COL26-015,Democratic Attorneys General Association,2026-09-22,fraud,,https://dems.ag/new-ad-keith-ellison-unveils-first-tv-ad-highlights-success-in-tackling-fraud/,sponsor_transcript_visible
