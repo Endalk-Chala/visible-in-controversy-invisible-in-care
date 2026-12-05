@@ -1,0 +1,9 @@
+query_id,platform,query_family,query_terms,period_start,period_end,geographic_rule,include_somali_keyword,execution_status,notes
+Q001,Meta,fraud,"fraud|waste|corruption|Feeding Our Future|Medicaid fraud",2026-01-01,2026-11-03,MN targeting or MN race,no,not_executed,Requires platform access and documented search yields
+Q002,Meta,immigration,"immigration|refugee|deportation|sanctuary",2026-01-01,2026-11-03,MN targeting or MN race,no,not_executed,Issue search independent of identity
+Q003,Meta,public_safety,"crime|public safety|gangs|violence",2026-01-01,2026-11-03,MN targeting or MN race,no,not_executed,Issue search independent of identity
+Q004,Google/YouTube,fraud,"fraud|waste|corruption|Medicaid fraud",2026-01-01,2026-11-03,MN political ads,no,not_executed,Use export or authorized archive access
+Q005,Google/YouTube,immigration,"immigration|refugee|deportation|sanctuary",2026-01-01,2026-11-03,MN political ads,no,not_executed,Use export or authorized archive access
+Q006,Google/YouTube,public_safety,"crime|safety|gangs|violence",2026-01-01,2026-11-03,MN political ads,no,not_executed,Use export or authorized archive access
+Q007,Archive,identity_supplement,"Somali|Somalis|Somali Minnesotans",2026-01-01,2026-11-03,MN political ads,yes,not_executed,Supplementary discovery not sole basis of inclusion
+Q008,FCC,political_files,"MN TV station political files; sponsor names and ad orders",2026-01-01,2026-11-03,MN station / purchase,no,not_executed,Buy records are not creative files
